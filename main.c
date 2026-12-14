@@ -12,9 +12,15 @@ int main() {
 
     int total = calculate_total(price, quantity);
 
-    printf("Shopping Calculator\n");
+    // 订单信息展示
+    printf("========== Order Information ==========\n");
+    printf("Order ID: 10001\n");
     printf("Product: Apple\n");
+    printf("Price: %d\n", price);
+    printf("Quantity: %d\n", quantity);
     printf("Total: %d\n", total);
+    printf("========================================\n");
 
     return 0;
 }
+
