@@ -13,8 +13,7 @@ int main() {
     int total = calculate_total(price, quantity);
 
     printf("Shopping Calculator\n");
-    printf("Price: %d\n", price);
-    printf("Quantity: %d\n", quantity);
+    printf("Product: Apple\n");
     printf("Total: %d\n", total);
 
     return 0;
