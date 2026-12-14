@@ -5,12 +5,16 @@
 int calculate_total(int price, int quantity) {
     return price * quantity;
 }
+int calculateTotal_Discount(int price, int quantity) {
+    return (price * quantity)-10;
+}
 
 int main() {
     int price = 100;
     int quantity = 3;
 
     int total = calculate_total(price, quantity);
+    int discount_total = calculateTotal_Discount(price, quantity);
 
     // 订单信息展示
     printf("========== Order Information ==========\n");
@@ -19,6 +23,7 @@ int main() {
     printf("Price: %d\n", price);
     printf("Quantity: %d\n", quantity);
     printf("Total: %d\n", total);
+    printf("DiscountTotal: %d\n",discount_total);
     printf("========================================\n");
 
     return 0;
