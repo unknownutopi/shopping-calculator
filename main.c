@@ -32,3 +32,6 @@ int main() {
 // it is a test for fetch from github
 // GitHub rebase test
 // Local rebase test
+// rebase:Add discount feature
+// rebase:Fix discount calculation
+// rebase:Fix another discount bug
