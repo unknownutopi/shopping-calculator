@@ -35,3 +35,4 @@ int main() {
 // rebase:Add discount feature
 // rebase:Fix discount calculation
 // rebase:Fix another discount bug
+// rebase:Add discount display
